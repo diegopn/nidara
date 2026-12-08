@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata in this file."
+title: "Nidara"
+authors:
+  - family-names: "Nascimento"
+    given-names: "Diego Pereira do"
+    email: "diego@teologico.club"
+    orcid: "https://orcid.org/0009-0008-6487-9890"
+    website: "https://diegopn.github.io/"
+abstract: "Static research-discovery application for searching and organizing publication, author, and dataset metadata."
+type: software
+license: "MIT"
+repository-code: "https://github.com/diegopn/nidara"
